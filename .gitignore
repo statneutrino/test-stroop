@@ -1,0 +1,8 @@
+.RData
+.Renviron
+.Rhistory
+.Rproj.user/
+.vscode/
+*.Rproj
+rsconnect/
+.Ruserdata
